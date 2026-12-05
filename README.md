@@ -2,9 +2,7 @@
 
 Small software and templates that fix everyday problems: Blender add-ons, photo-export date fixers and a chat-export tool. Everything is sold on Gumroad at <https://tanglement.gumroad.com/> and described at <https://tanglement.ai/>.
 
-**Quick links:** [Blender add-ons](#blender-add-ons) · [Photo date fixers](#exportfixer-photo-date-fixers) · [iMessage to PDF](#imessage-chat-export-to-pdf) · [Free browser tools](#free-tools)
-
-Topics covered: Blender camera moves, camera shake, VHS look, god rays, title animation and lens flare; fixing photo dates after a Google Photos Takeout, iCloud, Samsung or OneDrive export; exporting iMessage chats to PDF; free calculators for dolly zoom, field of view, aspect ratio and Google Takeout timestamps.
+Covers Blender camera moves, camera shake, VHS look, god rays, title animation and lens flare. Also fixing photo dates after a Google Photos Takeout, iCloud, Samsung or OneDrive export, exporting iMessage chats to PDF, and free calculators for dolly zoom, field of view, aspect ratio and Google Takeout timestamps.
 
 ## Blender add-ons
 
