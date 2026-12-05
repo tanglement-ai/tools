@@ -42,3 +42,10 @@ The free tools hub is at <https://tanglement.ai/tools/>. It has four browser cal
 
 - Website: <https://tanglement.ai/>
 - Store: <https://tanglement.ai/store/>
+
+## Technical details
+
+- Camera Shake, VHS Look and Title Animator are Blender extensions for Blender 4.2 and newer. Their automated tests run headless on Blender 4.2, 5.0 and 5.2 on Linux x86_64.
+- The three photo date fixers and the iMessage tool run in your browser. Files are read on your computer and are not uploaded.
+- Each photo date fixer and the iMessage tool unlock with a Gumroad license key. Any of the three date fixer keys unlocks the same app.
+- The iMessage tool reads a copy of chat.db that you make from your own Mac.
