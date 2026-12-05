@@ -11,6 +11,7 @@ Small software and templates that fix everyday problems: Blender add-ons, photo-
 | VHS Look | A VHS tape look for Blender 4.2+ renders: scanlines, tape wobble, chroma bleed, tracking noise, grain and a date stamp, with four presets. $9. | [tanglement.ai](https://tanglement.ai/blender-vhs-look/) | [Gumroad](https://tanglement.gumroad.com/l/blender-vhs-look) |
 | God Rays Kit | Light shafts for Blender 4.2+: a volumetric fog box, a glowing cone card from a spot light, and rays made in the compositor, with seven presets. $12. | [tanglement.ai](https://tanglement.ai/blender-god-rays/) | [Gumroad](https://tanglement.gumroad.com/l/blender-god-rays-kit) |
 | Title Animator | Text and title animation presets for Blender 4.2+: typewriter, slide, scale pop, fade and word drop, with duration controls. $12. | [tanglement.ai](https://tanglement.ai/blender-title-animator/) | [Gumroad](https://tanglement.gumroad.com/l/blender-title-animator) |
+| Lens Flare and Glare FX | Anamorphic streaks, ghosts, starbursts and glow for Blender 4.2+ in the compositor, with 15 presets. Works with Cycles and EEVEE. $19. | [tanglement.ai](https://tanglement.ai/blender-lens-flare-fx/) | [Gumroad](https://tanglement.gumroad.com/l/blender-lens-flare-fx) |
 
 ## ExportFixer: photo date fixers
 
@@ -45,7 +46,7 @@ The free tools hub is at <https://tanglement.ai/tools/>. It has four browser cal
 
 ## Technical details
 
-- Camera Shake, VHS Look and Title Animator are Blender extensions for Blender 4.2 and newer. CI runs headless tests on Blender 4.2, 5.0 and 5.2.
+- Camera Shake, VHS Look, Title Animator and Lens Flare and Glare FX are Blender extensions for Blender 4.2 and newer. CI runs headless tests on Blender 4.2, 5.0 and 5.2.
 - The three photo date fixers and the iMessage tool run in your browser. Files are read on your computer and are not uploaded.
 - Each photo date fixer and the iMessage tool unlock with a Gumroad license key. Any of the three date fixer keys unlocks the same app.
 - The iMessage tool reads a copy of chat.db that you make from your own Mac.
