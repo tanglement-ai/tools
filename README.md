@@ -1,0 +1,44 @@
+# Tanglement tools
+
+Small software and templates that fix everyday problems: Blender add-ons, photo-export date fixers and a chat-export tool. Everything is sold on Gumroad at <https://tanglement.gumroad.com/> and described at <https://tanglement.ai/>. This repository is a landing page only; it holds no code.
+
+## Blender add-ons
+
+| Product | What it does | Page | Gumroad |
+|---|---|---|---|
+| Camera Moves | 52 one-click camera moves for Blender: dolly, orbit, crane, shake and more. Adjustable, stackable and removable. From $19. | [tanglement.ai](https://tanglement.ai/blender-camera-moves/) | [Gumroad](https://tanglement.gumroad.com/l/blender-camera-moves) |
+| Camera Shake | Nine handheld shake styles with a profile for each focal length (14 mm to 200 mm), layered on any camera move. $12 one-time. | [tanglement.ai](https://tanglement.ai/blender-camera-shake/) | [Gumroad](https://tanglement.gumroad.com/l/blender-camera-shake) |
+| VHS Look | A VHS tape look for Blender 4.2+ renders: scanlines, tape wobble, chroma bleed, tracking noise, grain and a date stamp, with four presets. Tested on Linux x86_64. $9. | [tanglement.ai](https://tanglement.ai/blender-vhs-look/) | [Gumroad](https://tanglement.gumroad.com/l/blender-vhs-look) |
+| God Rays Kit | Light shafts for Blender 4.2+: a volumetric fog box, a glowing cone card from a spot light, and rays made in the compositor, with seven presets. | [tanglement.ai](https://tanglement.ai/blender-god-rays/) | [Gumroad](https://tanglement.gumroad.com/l/blender-god-rays-kit) |
+| Title Animator | Text and title animation presets for Blender 4.2+: typewriter, slide, scale pop, fade and word drop, with duration controls. Tested on Linux x86_64. $12. | [tanglement.ai](https://tanglement.ai/blender-title-animator/) | [Gumroad](https://tanglement.gumroad.com/l/blender-title-animator) |
+
+## ExportFixer: photo date fixers
+
+These run in your browser and nothing is uploaded. The overview is at <https://tanglement.ai/export-fixer/>.
+
+| Product | What it does | Page | Gumroad |
+|---|---|---|---|
+| Google Photos Takeout Date Fixer | Puts the real date and GPS back into Google Photos Takeout photos and videos, from the JSON files that come with the export. 200 files free, then $9.99 once. | [tanglement.ai](https://tanglement.ai/google-photos-takeout-date-fixer/) | [Gumroad](https://tanglement.gumroad.com/l/google-photos-takeout-date-fixer) |
+| iCloud Photos Date Fixer | Puts the real capture date back into photos and videos downloaded from iCloud, from Apple's date list, the dates inside the files or the file names. 200 files free, then $9.99 once. | [tanglement.ai](https://tanglement.ai/icloud-photos-date-fixer/) | [Gumroad](https://tanglement.gumroad.com/l/icloud-photos-date-fixer) |
+| Samsung, OneDrive and Android Gallery Date Fixer | Sets the real date on Samsung, Android and OneDrive photos and videos from their EXIF data or file names. First 200 files free. | [tanglement.ai](https://tanglement.ai/samsung-onedrive-date-fixer/) | [Gumroad](https://tanglement.gumroad.com/l/samsung-onedrive-date-fixer) |
+
+## iMessage Chat Export to PDF
+
+Turns a copy of your Mac's Messages database (chat.db) into a readable PDF in your browser. $12 one-time.
+
+- Page: <https://tanglement.ai/imessage-chat-pdf/>
+- Gumroad: <https://tanglement.gumroad.com/l/imessage-chat-pdf>
+
+## Free tools
+
+The free tools hub is at <https://tanglement.ai/tools/>. It has four browser calculators:
+
+- [Google Takeout Timestamp Converter](https://tanglement.ai/tools/google-takeout-timestamp-converter/): paste the photoTakenTime number from a Google Takeout JSON file, or the whole file, and see the real date and time.
+- [Blender Dolly Zoom Calculator](https://tanglement.ai/tools/blender-dolly-zoom-calculator/): enter the starting focal length and distances and get the focal length that keeps your subject the same size.
+- [Blender Focal Length and Field of View Calculator](https://tanglement.ai/tools/blender-focal-length-fov-calculator/): convert focal length to field of view and back for any sensor width, with Blender's default 36 mm sensor.
+- [Film Aspect Ratio and Resolution Calculator](https://tanglement.ai/tools/film-aspect-ratio-resolution-calculator/): pick a film aspect ratio and a width and get the exact height, plus the letterbox bar size inside a 16:9 frame.
+
+## More
+
+- Website: <https://tanglement.ai/>
+- Store: <https://tanglement.ai/store/>
